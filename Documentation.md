@@ -1,4 +1,4 @@
-This repository provides two C++ classes to enable continuum robot state estimation. Example usage of the code can be found [alongside the open-source code](https://github.com/SvenLilge/Continuum-MultiRobot-Estimation/tree/main/src/examples).
+This repository provides two C++ classes to enable continuum robot state estimation. The first is responsible for the estimation itself, while the second provides a 3D rendering of the result. Example usage of the code can be found [alongside the open-source code](https://github.com/SvenLilge/Continuum-MultiRobot-Estimation/tree/main/src/examples).
 
 # Continuum Robot State Estimator
 
