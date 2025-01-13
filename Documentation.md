@@ -188,3 +188,28 @@ void printNodeInfo(SystemState::RobotState::Node node);
 ```
 
 # Visualizer
+
+The following provides an over of the `Visualizer` class in C++ for rendering the state estimate of continuum robots.
+
+## Constructors
+
+Creates a visualizer with a given robot topology.
+
+```cpp
+Visualizer(ContinuumRobotStateEstimator::RobotTopology topology);
+~Visualizer();
+```
+
+## Public Methods
+
+### Update Visualization
+
+Updates the visualization with a new system state.
+- `state`: The current state to render.
+- `render_frames`: Whether to render coordinate frames at discrete estimation nodes.
+- `render_covariance`: Whether to render position covariance ellipsoids alongside the state mean.
+- `n_std`: The number of standard deviations for covariance rendering.
+
+```cpp
+void update(ContinuumRobotStateEstimator::SystemState state, bool render_frames = true, bool render_covariance = false, int n_std = 3);
+```
