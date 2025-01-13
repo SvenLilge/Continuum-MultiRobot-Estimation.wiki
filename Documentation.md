@@ -191,13 +191,12 @@ void printNodeInfo(SystemState::RobotState::Node node);
 
 The following provides an over of the `Visualizer` class in C++ for rendering the state estimate of continuum robots.
 
-## Constructors
+## Constructor
 
 Creates a visualizer with a given robot topology.
 
 ```cpp
 Visualizer(ContinuumRobotStateEstimator::RobotTopology topology);
-~Visualizer();
 ```
 
 ## Public Methods
